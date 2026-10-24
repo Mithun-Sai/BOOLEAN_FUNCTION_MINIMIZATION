@@ -14,9 +14,9 @@ Hardware – PCs, Cyclone II , USB flasher
 
 **Software – Quartus prime**
 
-**Theory**
 
 **Logic Diagram**
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/8351a335-2736-44b6-a0f9-c3585a8bfd03" />
 
 **Procedure**
 
@@ -33,18 +33,21 @@ Hardware – PCs, Cyclone II , USB flasher
 
 **Program:**
 
-/* Program to implement the given logic function and to verify its operations in quartus using Verilog programming. 
+Program to implement the given logic function and to verify its operations in quartus using Verilog programming. 
 
-Developed by: RegisterNumber:*/
+Developed by: Mithun Sai P
 
-
-**RTL realization**
+RegisterNumber: 212225100026
 
 **Output:**
 
-**RTL**
+**RTL realization**
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/e32c676c-8f67-4fa4-a439-194e5dbef4ea" />
 
-**Timing Diagram**
+
+**RTL**
+<img width="1366" height="728" alt="image" src="https://github.com/user-attachments/assets/1035dbc2-8ecc-4848-b2b2-3fea91aefd59" />
+
 
 **Result:**
 
