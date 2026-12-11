@@ -31,14 +31,13 @@ Hardware – PCs, Cyclone II , USB flasher
 5.	For different input combinations generate the timing diagram.
 
 
-**Program:**
-
+## Program:
 Program to implement the given logic function and to verify its operations in quartus using Verilog programming. 
 
 Developed by: Mithun Sai P
 
 RegisterNumber: 212225100026
-```c
+```verilog
 module exp2(a,b,c,d,f1,w,x,y,z,f2);
 
 input a,b,c,d,w,x,y,z;
